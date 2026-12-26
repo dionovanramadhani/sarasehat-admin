@@ -1,0 +1,24 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Environment files (keep .env.example committed)
+.env
+.env.local
+.env.development
+.env.staging
+.env.production
+.env.*.local
+
+# Misc
+.DS_Store
+*.log
+npm-debug.log*
+next-env.d.ts
+.vscode/
+.idea/
